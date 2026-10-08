@@ -20,8 +20,11 @@
 ### 🔹 About me
 Mihai here. I'm a geek <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> with a passion for **networking** and **AI**.<br />
 
-### 🔹 Current focus: Building network AI apps
-  - ✨ **llmTrunk** - Skill-tagged routing gateway built on top of LiteLLM.<br />
+### 🔹 Current focus: Building AI and FinOps tools
+  A 
+  - ✨ **usdash** - Live terminal dashboard for your own Claude Code costs.<br />
+    - *Code available [**here**](https://github.com/pdudotdev/usdash)*<br />
+  - **llmTrunk** - Skill-tagged routing gateway built on top of LiteLLM.<br />
     - *Code available [**here**](https://github.com/pdudotdev/llm-trunk)*<br />
   - **dblCheck** - AI-assisted network intent validation framework with MCP.
     - *Code available [**here**](https://github.com/pdudotdev/dblCheck/)*<br />
