@@ -20,20 +20,19 @@
 ### 🔹 About me
 Mihai here. I'm a geek <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> with a passion for **networking** and **AI**.<br />
 
-### 🔹 Current focus: Building AI and FinOps tools
-  A 
-  - ✨ **usdash** - Live terminal dashboard for your own Claude Code costs.<br />
-    - *Code available [**here**](https://github.com/pdudotdev/usdash)*<br />
-  - **llmTrunk** - Skill-tagged routing gateway built on top of LiteLLM.<br />
+### 🔹 Current focus: Building AI FinOps tools
+  - ✨ **llmTrunk** - Skill-tagged routing gateway built on top of LiteLLM.<br />
     - *Code available [**here**](https://github.com/pdudotdev/llm-trunk)*<br />
+
+### 🔹 Legacy projects and experiments: Network task automation
+  - **usdash** - Live terminal dashboard for your own Claude Code costs.<br />
+    - *Code available [**here**](https://github.com/pdudotdev/usdash)*<br />
   - **dblCheck** - AI-assisted network intent validation framework with MCP.
     - *Code available [**here**](https://github.com/pdudotdev/dblCheck/)*<br />
   - **aiNOC** - Network troubleshooting framework for multi-vendor networks.
     - *Code available [**here**](https://github.com/pdudotdev/aiNOC/)*<br />
   - **aiQA** - AI-powered, RAG-based test case generator for multi-vendor networks.
     - *Code available [**here**](https://github.com/pdudotdev/aiQA)*<br />
-
-### 🔹 Legacy projects: Network task automation
   - **YANA** - RAG-powered troubleshooting assistant for multi-vendor networks.
     - *Code available [**here**](https://github.com/pdudotdev/YANA)*<br />
   - **EOS mgmt** - Testing CLI/SSH, NETCONF, RESTCONF, gNMI, eAPI on Arista EOS.
