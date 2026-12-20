@@ -21,7 +21,7 @@
 Mihai here. I'm a geek <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> with a passion for **networking** and **AI**.<br />
 
 ### 🔹 Looking for a job?
-  - 💼 Open roles in networking & AI infra I can refer you to.
+  - 💼 Open roles in networking, software & AI infrastructure I can refer you to.
     - *Subscribe to [**Inner Circle Tech Jobs**](https://www.linkedin.com/newsletters/inner-circle-tech-jobs-7540352001965101056/)*<br />
 
 ### 🔹 Current focus: Building AI FinOps tools
